@@ -221,7 +221,6 @@
 
       # AI/ML
       "jundot/omlx/omlx"       # oMLX: MLX-based local LLM inference server for Apple Silicon (OpenAI-compatible API)
-      "youssofal/mtplx/mtplx"  # MTPLX: MLX-based local LLM inference
     ];
 
     # ========================================================================
