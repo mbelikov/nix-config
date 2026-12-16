@@ -220,7 +220,16 @@
       "yazi"        # Simple and fast file manager written in Rust
 
       # AI/ML
-      "jundot/omlx/omlx"       # oMLX: MLX-based local LLM inference server for Apple Silicon (OpenAI-compatible API)
+      {
+        # oMLX: MLX-based local LLM inference server for Apple Silicon (OpenAI-compatible API)
+        # with-grammar: xgrammar for structured output; needed by models with custom
+        # tokenizer code (e.g. Qwen4). Pulls torch (~2 GB).
+        # NOTE: brew bundle does NOT reinstall an already-installed formula when
+        # args change; after changing args run once by hand:
+        #   brew reinstall jundot/omlx/omlx --with-<option>
+        name = "jundot/omlx/omlx";
+        args = [ "with-grammar" ];
+      }
     ];
 
     # ========================================================================
